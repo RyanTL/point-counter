@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    background-color: gray;
+    color: whitesmoke;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin: 100px auto;
+    background-color: rgb(51, 51, 132);
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+}
+.counter{
+    background-color: black;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    color: red;
+
+}
+.buton{
+    padding: 5px;
+    border: 1px solid rgb(221, 221, 221);
+    border-radius: 5px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    display: inline-flex;
+    margin-bottom: 20px;
+}
+
+.buton:hover {
+    background-color: rgba(255, 255, 255, 0.289);
+    color: rgb(41, 80, 199);
+    cursor: pointer;
+
+}
